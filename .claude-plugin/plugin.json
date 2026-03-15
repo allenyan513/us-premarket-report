@@ -1,0 +1,9 @@
+{
+  "name": "us-premarket-report",
+  "version": "0.2.0",
+  "description": "Automated US stock market pre-opening report. Reads your portfolio from a local CSV file, fetches pre-market prices, index futures, macro events, and individual stock news via web search, then sends a beautifully styled HTML email report directly to your inbox.",
+  "author": {
+    "name": "Allen"
+  },
+  "keywords": ["stock", "finance", "investing", "pre-market", "morning-report", "portfolio"]
+}
